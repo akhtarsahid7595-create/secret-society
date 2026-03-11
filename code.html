@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Mind Weapon Protocol | Elite Cognitive Architecture</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&amp;family=Inter:wght@300;400;600&amp;family=Public+Sans:wght@400;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#8f5bff",
+                        "accent": "#46e1d4",
+                        "background-dark": "#050608",
+                        "section-dark": "#0b0f16",
+                        "border-dark": "#1a1f26",
+                    },
+                    fontFamily: {
+                        "display": ["Cinzel", "serif"],
+                        "sans": ["Inter", "sans-serif"],
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            background-color: #050608;
+            color: #e2e8f0;
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+        .noise-overlay {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: url('https://grainy-gradients.vercel.app/noise.svg');
+            opacity: 0.05;
+            pointer-events: none;
+            z-index: 50;
+        }
+        .geometric-line {
+            background: linear-gradient(90deg, transparent, #8f5bff, transparent);
+            height: 1px;
+            width: 100%;
+        }
+        .neon-border-violet {
+            box-shadow: 0 0 10px rgba(143, 91, 255, 0.2);
+            border: 1px solid rgba(143, 91, 255, 0.3);
+        }
+        .neon-border-cyan {
+            box-shadow: 0 0 10px rgba(70, 225, 212, 0.2);
+            border: 1px solid rgba(70, 225, 212, 0.3);
+        }
+        h1, h2, h3 {
+            font-family: 'Cinzel', serif;
+        }
+    </style>
+</head>
+<body class="bg-background-dark text-slate-100">
+<div class="noise-overlay"></div>
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<header class="sticky top-0 z-40 flex items-center justify-between border-b border-border-dark bg-background-dark/80 px-6 py-4 backdrop-blur-md lg:px-20">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-3xl">change_history</span>
+<h2 class="text-xl font-black uppercase tracking-widest text-white">Mind Weapon</h2>
+</div>
+<nav class="hidden items-center gap-8 lg:flex">
+<a class="text-xs font-bold uppercase tracking-widest text-slate-400 hover:text-primary" href="#systems">Systems</a>
+<a class="text-xs font-bold uppercase tracking-widest text-slate-400 hover:text-primary" href="#pricing">Pricing</a>
+<a class="text-xs font-bold uppercase tracking-widest text-slate-400 hover:text-primary" href="#apps">Console</a>
+<button class="rounded-none border border-primary bg-primary/10 px-6 py-2 text-xs font-black uppercase tracking-[0.2em] text-primary hover:bg-primary hover:text-white transition-all">
+                    Enter Protocol
+                </button>
+</nav>
+<span class="material-symbols-outlined lg:hidden">menu</span>
+</header>
+<main class="flex-1">
+<!-- Hero Section -->
+<section class="relative flex flex-col items-center justify-center px-6 py-24 text-center lg:py-40">
+<div class="absolute inset-0 z-0 opacity-20" style="background-image: radial-gradient(circle at center, #8f5bff33 0%, transparent 70%);"></div>
+<div class="relative z-10 max-w-5xl">
+<div class="mb-6 flex justify-center">
+<span class="rounded-full border border-accent/30 bg-accent/10 px-4 py-1 text-[10px] font-bold uppercase tracking-[0.3em] text-accent">Initiation Active</span>
+</div>
+<h1 class="mb-8 text-5xl font-black leading-tight tracking-tight text-white md:text-7xl lg:text-8xl">
+                        Build A Mind No One Can <span class="text-primary">Compete</span> With
+                    </h1>
+<p class="mx-auto mb-10 max-w-2xl text-lg font-light leading-relaxed text-slate-400 md:text-xl">
+                        Rebuild your inner OS. Transform scattered thoughts into a precision instrument of execution. The protocol for those who refuse to be average.
+                    </p>
+<div class="flex flex-col items-center justify-center gap-4 sm:flex-row">
+<button class="w-full rounded-none bg-primary px-10 py-5 text-sm font-black uppercase tracking-[0.3em] text-white hover:bg-primary/80 sm:w-auto">
+                            Enter The Protocol
+                        </button>
+<button class="w-full rounded-none border border-slate-700 bg-transparent px-10 py-5 text-sm font-black uppercase tracking-[0.3em] text-slate-400 hover:border-slate-500 sm:w-auto">
+                            View Systems
+                        </button>
+</div>
+<div class="mt-16 flex flex-wrap justify-center gap-8 text-[10px] font-bold uppercase tracking-[0.2em] text-slate-500">
+<span class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">verified</span> Cognitive Superiority</span>
+<span class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">verified</span> Dark Polymathy</span>
+<span class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">verified</span> Inner OS Architecture</span>
+</div>
+</div>
+</section>
+<div class="geometric-line"></div>
+<!-- Pain/Truth Section -->
+<section class="bg-section-dark px-6 py-24 lg:px-20">
+<div class="mx-auto max-w-6xl">
+<div class="grid gap-16 lg:grid-cols-2 lg:items-center">
+<div>
+<h2 class="mb-6 text-4xl font-bold leading-tight text-white md:text-5xl">You're Not Broken, You Need An <span class="text-accent">Inner OS</span></h2>
+<p class="mb-8 text-lg text-slate-400">Traditional productivity is a facade. You don't need more 'hacks'; you need a fundamental restructuring of your mental architecture. Most minds are operating on outdated, fragmented software.</p>
+<div class="space-y-6">
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary">warning</span>
+<div>
+<h4 class="font-bold text-white">The Truth</h4>
+<p class="text-sm text-slate-500">Your current mental state is a victim of modern noise and dopamine-driven fragmentation. You are being outpaced by those who control their focus.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-accent">shield</span>
+<div>
+<h4 class="font-bold text-white">The Solution</h4>
+<p class="text-sm text-slate-500">The Protocol provides the tactical framework to weaponize your intelligence through modular mental systems.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="relative aspect-square overflow-hidden rounded-xl border border-border-dark bg-background-dark group">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/20 to-accent/20 opacity-30 group-hover:opacity-50 transition-opacity"></div>
+<img class="h-full w-full object-cover grayscale mix-blend-overlay" data-alt="Abstract glowing neural network and brain visualization" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD85WKDIAyVPyB4GdvdK1Qt_GcyxrtsT4y0JXVweLGjyfi99f0XZCvVyHkmb5o6nFbCKsAWv1iE9NcyFyEM_nVug6qRQWwdEbVWXnRnae604LS2tDOkTf40YuogolVZstv8nZRWZHQ6FQa4OP1V-bq463uTxeqX311FQYAOc2crBm5eH9a26EOUG8pmJm87WgtVqIQC6gGMdr17EYkExl6780t7chkJQUX7T6qdl2QruAcgMKsgYu-39vYQLCOyxwBaOj7PWNqr0Jan"/>
+<div class="absolute bottom-6 left-6 right-6 border border-white/10 bg-black/60 p-6 backdrop-blur-sm">
+<p class="text-xs font-mono uppercase tracking-widest text-accent">System_Diagnostic: Running...</p>
+<div class="mt-2 h-1 w-full bg-slate-800"><div class="h-1 bg-accent w-2/3"></div></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Systems Vertical Timeline -->
+<section class="px-6 py-24 lg:px-20 bg-background-dark" id="systems">
+<div class="mx-auto max-w-4xl text-center">
+<h2 class="mb-16 text-4xl font-bold uppercase tracking-widest text-white">The Five Pillars</h2>
+<div class="relative space-y-20 before:absolute before:left-1/2 before:top-0 before:h-full before:w-[1px] before:-translate-x-1/2 before:bg-gradient-to-b before:from-primary before:via-accent before:to-transparent">
+<!-- System 1 -->
+<div class="relative flex flex-col items-center md:flex-row md:justify-between">
+<div class="z-10 flex h-16 w-16 items-center justify-center rounded-full border-2 border-primary bg-background-dark text-primary">
+<span class="material-symbols-outlined text-3xl">swords</span>
+</div>
+<div class="mt-6 w-full text-center md:mt-0 md:w-[40%] md:text-right">
+<h3 class="text-xl font-bold text-white">Tactical Execution</h3>
+<p class="text-sm text-slate-500">Converting abstract strategy into decisive daily action without hesitation.</p>
+</div>
+<div class="hidden md:block md:w-[40%]"></div>
+</div>
+<!-- System 2 -->
+<div class="relative flex flex-col items-center md:flex-row md:justify-between">
+<div class="hidden md:block md:w-[40%]"></div>
+<div class="z-10 flex h-16 w-16 items-center justify-center rounded-full border-2 border-accent bg-background-dark text-accent">
+<span class="material-symbols-outlined text-3xl">psychology</span>
+</div>
+<div class="mt-6 w-full text-center md:mt-0 md:w-[40%] md:text-left">
+<h3 class="text-xl font-bold text-white">Cognitive Mapping</h3>
+<p class="text-sm text-slate-500">Visualizing complex systems and information hierarchies in real-time.</p>
+</div>
+</div>
+<!-- System 3 -->
+<div class="relative flex flex-col items-center md:flex-row md:justify-between">
+<div class="z-10 flex h-16 w-16 items-center justify-center rounded-full border-2 border-primary bg-background-dark text-primary">
+<span class="material-symbols-outlined text-3xl">hub</span>
+</div>
+<div class="mt-6 w-full text-center md:mt-0 md:w-[40%] md:text-right">
+<h3 class="text-xl font-bold text-white">Node Expansion</h3>
+<p class="text-sm text-slate-500">The polymathic process of linking disparate domains into a unified web of knowledge.</p>
+</div>
+<div class="hidden md:block md:w-[40%]"></div>
+</div>
+<!-- System 4 -->
+<div class="relative flex flex-col items-center md:flex-row md:justify-between">
+<div class="hidden md:block md:w-[40%]"></div>
+<div class="z-10 flex h-16 w-16 items-center justify-center rounded-full border-2 border-accent bg-background-dark text-accent">
+<span class="material-symbols-outlined text-3xl">security</span>
+</div>
+<div class="mt-6 w-full text-center md:mt-0 md:w-[40%] md:text-left">
+<h3 class="text-xl font-bold text-white">Mental Fortification</h3>
+<p class="text-sm text-slate-500">Establishing unshakeable boundaries against external distraction and manipulation.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Apps/Console Section -->
+<section class="bg-section-dark px-6 py-24 lg:px-20" id="apps">
+<div class="mx-auto max-w-6xl text-center mb-16">
+<h2 class="text-4xl font-bold text-white mb-4">The Command Console</h2>
+<p class="text-slate-400">Three modular interfaces to control your cognitive output.</p>
+</div>
+<div class="grid gap-8 md:grid-cols-3">
+<div class="rounded-xl border border-border-dark bg-background-dark p-6 transition-transform hover:-translate-y-2">
+<div class="mb-6 aspect-video overflow-hidden rounded-lg bg-slate-900 border border-slate-800">
+<img class="w-full h-full object-cover opacity-50 grayscale" data-alt="Futuristic dark UI dashboard with calendar and tasks" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOp1cNOVZFPVzyblMmGmGaSi3w78UAaMnepXaYuS0F5MH8MQKoXJACNtlFVfB6b0CCM9WYQwNGEB2a8MMNFZ2n2ya5wippl0UNmLst6XoNTboaj8sRjTJ0EZ6cTGks7uufO5l66qojxnGZG4ODveD6WcPyg53NCysfUG7lGdMl_2s82F2kETK3_eCWzTG3OaAxZfEnP2NGesIbXy-LhDzhqsL1uCcsFdXBOFZiuVMGHiSx8BkUN8HRAR3RgzwOU8bI7VLzbNzLZnQ6"/>
+</div>
+<h4 class="text-lg font-bold text-white mb-2">War Day Planner</h4>
+<p class="text-sm text-slate-500 mb-4">A high-stakes daily architect focusing on leverage points, not list-checking.</p>
+<ul class="text-[10px] uppercase tracking-widest text-accent space-y-1">
+<li>+ Leverage Scoring</li>
+<li>+ Entropy Tracking</li>
+</ul>
+</div>
+<div class="rounded-xl border border-primary/30 bg-background-dark p-6 transition-transform hover:-translate-y-2 shadow-[0_0_20px_rgba(143,91,255,0.1)]">
+<div class="mb-6 aspect-video overflow-hidden rounded-lg bg-slate-900 border border-primary/20">
+<img class="w-full h-full object-cover opacity-60 grayscale" data-alt="Abstract network of interconnected dots and nodes UI" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvHwexyhCmaZcMNavMQT2Qw8rHv3BZthEpnXI6B2VHzpAxEvtL5TtNSE4h289wpbLsGugKTlFpXC2Uyv7qnlaS0GPbKdkYydhyS-gGakHR22V_Ial6zb9jLgusjY8xx4Cc2Ilz1MMXgTBjcwqYyOsJpgleZ3b_3urgiVjwbHNDCck9aewQ3W6xc6YtsroiGLfl68f4fzVu2nU-NUNuzBA5Ta3sHglJy8lnyNDqfG0t_bs_1MQrmQHGAFgxVYe4x3uGYGEFiNsVzVqj"/>
+</div>
+<h4 class="text-lg font-bold text-white mb-2">Polymath Focus Board</h4>
+<p class="text-sm text-slate-500 mb-4">Cross-disciplinary knowledge map to identify unique insights across fields.</p>
+<ul class="text-[10px] uppercase tracking-widest text-primary space-y-1">
+<li>+ Node Correlation</li>
+<li>+ Deep-Link Engine</li>
+</ul>
+</div>
+<div class="rounded-xl border border-border-dark bg-background-dark p-6 transition-transform hover:-translate-y-2">
+<div class="mb-6 aspect-video overflow-hidden rounded-lg bg-slate-900 border border-slate-800">
+<img class="w-full h-full object-cover opacity-50 grayscale" data-alt="Secure data encryption visualization UI" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBp-XpjA81x6OhftwhfIqwYwEfcvBvNSbtz959fnD16rulkP0OAHbzhw22SKEmVG_WHKi5dgvxUUKL8Z6duTnDCckxtddhUBS8R8f7u3HAmdlN5zBJTYSOcN6NQHdHqwD3jpFdvzVCNh0K44YeZCDOguJiX5JscUXn75fVQAPb03Ft_dOQVVGxlZNpyS7kPp8w5oTE11LbsXEdzzAf40qcXQvR3zzCPJIQCpnepv_PVPgFLPdTO0jm_tvYSR611VpTOngaXGLwlDXEm"/>
+</div>
+<h4 class="text-lg font-bold text-white mb-2">Mind &amp; Boundary Console</h4>
+<p class="text-sm text-slate-500 mb-4">Real-time focus monitoring and boundary enforcement protocols.</p>
+<ul class="text-[10px] uppercase tracking-widest text-accent space-y-1">
+<li>+ Bio-Response Log</li>
+<li>+ Isolation Mode</li>
+</ul>
+</div>
+</div>
+</section>
+<!-- Pricing Section -->
+<section class="px-6 py-24 lg:px-20 bg-background-dark" id="pricing">
+<div class="mx-auto max-w-6xl">
+<div class="mb-16 text-center">
+<h2 class="text-4xl font-bold uppercase tracking-widest text-white">Initiation Tiers</h2>
+</div>
+<div class="grid gap-8 md:grid-cols-3">
+<!-- Tier 1 -->
+<div class="neon-border-violet flex flex-col justify-between p-8 bg-section-dark transition-all hover:bg-slate-900/50">
+<div>
+<h3 class="text-xl font-bold text-white mb-2">Initiate</h3>
+<div class="flex items-baseline gap-1 mb-6">
+<span class="text-4xl font-black text-white">$8</span>
+<span class="text-xs text-slate-500">/MONTH</span>
+</div>
+<ul class="space-y-4 text-sm text-slate-400 mb-8">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check_circle</span> Core Protocol Access</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check_circle</span> War Day Planner</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check_circle</span> Private Circle Access</li>
+</ul>
+</div>
+<button class="w-full border border-primary py-4 text-xs font-bold uppercase tracking-widest text-primary hover:bg-primary hover:text-white transition-all">Select Protocol</button>
+</div>
+<!-- Tier 2 -->
+<div class="neon-border-cyan flex flex-col justify-between p-8 bg-section-dark scale-105 border-2 transition-all hover:bg-slate-900/50 relative">
+<div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-accent px-4 py-1 text-[10px] font-black uppercase tracking-widest text-background-dark">Most Lethal</div>
+<div>
+<h3 class="text-xl font-bold text-white mb-2">Polymath</h3>
+<div class="flex items-baseline gap-1 mb-6">
+<span class="text-4xl font-black text-white">$12</span>
+<span class="text-xs text-slate-500">/MONTH</span>
+</div>
+<ul class="space-y-4 text-sm text-slate-400 mb-8">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-accent text-sm">check_circle</span> All Initiate Features</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-accent text-sm">check_circle</span> Polymath Focus Board</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-accent text-sm">check_circle</span> Bi-Weekly Updates</li>
+</ul>
+</div>
+<button class="w-full bg-accent py-4 text-xs font-bold uppercase tracking-widest text-background-dark hover:bg-accent/80 transition-all">Select Protocol</button>
+</div>
+<!-- Tier 3 -->
+<div class="neon-border-violet flex flex-col justify-between p-8 bg-section-dark transition-all hover:bg-slate-900/50">
+<div>
+<h3 class="text-xl font-bold text-white mb-2">Apex Predator</h3>
+<div class="flex items-baseline gap-1 mb-6">
+<span class="text-4xl font-black text-white">$19</span>
+<span class="text-xs text-slate-500">/MONTH</span>
+</div>
+<ul class="space-y-4 text-sm text-slate-400 mb-8">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check_circle</span> All Polymath Features</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check_circle</span> Boundary Console</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check_circle</span> 1-on-1 Strategic Log</li>
+</ul>
+</div>
+<button class="w-full border border-primary py-4 text-xs font-bold uppercase tracking-widest text-primary hover:bg-primary hover:text-white transition-all">Select Protocol</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Personas Section -->
+<section class="bg-section-dark px-6 py-24 lg:px-20 border-y border-border-dark">
+<div class="mx-auto max-w-6xl">
+<h2 class="text-3xl font-bold text-center mb-16 uppercase tracking-widest text-slate-500">Who Are You?</h2>
+<div class="grid gap-6 md:grid-cols-3">
+<div class="bg-background-dark p-8 border border-border-dark group hover:border-primary/50 transition-colors">
+<h4 class="text-primary text-xs font-bold uppercase tracking-[0.3em] mb-4">Type I</h4>
+<h3 class="text-xl font-bold text-white mb-4">Overthinking Weapon</h3>
+<p class="text-sm text-slate-400">For those paralyzed by high intelligence. We convert your analysis into an engine of absolute forward momentum.</p>
+</div>
+<div class="bg-background-dark p-8 border border-border-dark group hover:border-accent/50 transition-colors">
+<h4 class="text-accent text-xs font-bold uppercase tracking-[0.3em] mb-4">Type II</h4>
+<h3 class="text-xl font-bold text-white mb-4">Polymath In Progress</h3>
+<p class="text-sm text-slate-400">For the curious generalist who needs a frame to hold all their interests without losing focus on the mission.</p>
+</div>
+<div class="bg-background-dark p-8 border border-border-dark group hover:border-primary/50 transition-colors">
+<h4 class="text-primary text-xs font-bold uppercase tracking-[0.3em] mb-4">Type III</h4>
+<h3 class="text-xl font-bold text-white mb-4">Quiet Loyal One</h3>
+<p class="text-sm text-slate-400">For the high-performer who operates in silence and needs a private, encrypted system of mental governance.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- FAQ Section -->
+<section class="px-6 py-24 lg:px-20 bg-background-dark">
+<div class="mx-auto max-w-3xl">
+<h2 class="text-3xl font-bold text-white mb-12 text-center">Frequently Asked</h2>
+<div class="space-y-4">
+<details class="group border-b border-border-dark pb-4">
+<summary class="flex cursor-pointer items-center justify-between text-lg font-bold text-slate-300 hover:text-white">
+                                Is this for beginners?
+                                <span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<p class="mt-4 text-sm text-slate-500">The Protocol is designed for those with an existing baseline of discipline. It is a refinement system, not an introductory course on basic productivity.</p>
+</details>
+<details class="group border-b border-border-dark pb-4">
+<summary class="flex cursor-pointer items-center justify-between text-lg font-bold text-slate-300 hover:text-white">
+                                How long to see results?
+                                <span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<p class="mt-4 text-sm text-slate-500">Phase 1 (Defragmentation) takes 7 days. By day 14, the first modules of the Inner OS will be operational. Peak performance usually hits by day 45.</p>
+</details>
+<details class="group border-b border-border-dark pb-4">
+<summary class="flex cursor-pointer items-center justify-between text-lg font-bold text-slate-300 hover:text-white">
+                                Is my data encrypted?
+                                <span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<p class="mt-4 text-sm text-slate-500">The Console uses local-first encryption. We do not store your intellectual nodes on our servers; they live on your hardware alone.</p>
+</details>
+</div>
+</div>
+</section>
+<!-- Final CTA Section -->
+<section class="relative overflow-hidden px-6 py-32 text-center bg-section-dark">
+<div class="absolute inset-0 z-0 opacity-10">
+<img class="w-full h-full object-cover scale-150 grayscale" data-alt="High-contrast black and white human brain scan" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjwOFqtXmXcw9WZc7lSV7gsm30mQa8E6IVsat0m-bVSfi1ctQmQntoRCCPihKWtF96sBEXMl8Mgga7CGi-LJOHcnuZTe5ObvInXCEAxLVMIa8hqF1yeOphJAHUXdKjlRLttctcgtLbjSMuQ68RtHCuRdSR-eAKvr8c2rLuPlPfLZAk2IWi-sZ7Eg2RrhtanTCqyhop2wTxklHZdhSMshO8kvWWb5APis_TZZfTROj-vNBZ1_7eBLLbaDc7hAzofSKklHeiEtc6qr8j"/>
+</div>
+<div class="relative z-10 mx-auto max-w-4xl">
+<h2 class="mb-8 text-4xl font-black leading-tight text-white md:text-6xl">Your Mind Is Already Dangerous.<br/><span class="text-accent">Make It Unbeatable.</span></h2>
+<p class="mb-12 text-slate-400">The Protocol is waiting. The initiation sequence is active.</p>
+<button class="bg-primary px-12 py-6 text-sm font-black uppercase tracking-[0.4em] text-white hover:scale-105 transition-transform shadow-[0_0_30px_rgba(143,91,255,0.4)]">
+                        Initialize Protocol
+                    </button>
+</div>
+</section>
+</main>
+<footer class="border-t border-border-dark bg-background-dark px-6 py-12 lg:px-20">
+<div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-8 md:flex-row">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">change_history</span>
+<h2 class="text-sm font-black uppercase tracking-[0.3em] text-white">Mind Weapon Protocol</h2>
+</div>
+<div class="flex gap-8 text-[10px] font-bold uppercase tracking-widest text-slate-500">
+<a class="hover:text-primary" href="#">Term of Use</a>
+<a class="hover:text-primary" href="#">Encryption Policy</a>
+<a class="hover:text-primary" href="#">Contact Command</a>
+</div>
+<p class="text-[10px] text-slate-600">© 2024 MWP SYTEMS. ALL RIGHTS RESERVED.</p>
+</div>
+</footer>
+</div>
+</body></html>
