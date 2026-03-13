@@ -3,24 +3,24 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Mind Weapon | Elite Cognitive Architecture</title>
+<title>SECRET SOCIETY | Knowledge for the Few</title>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
   :root {
-    --purple: #8b5cf6;
-    --purple-light: #a78bfa;
-    --cyan: #22d3ee;
-    --cyan-light: #67e8f9;
-    --bg: #05060a;
-    --bg2: #090c14;
-    --bg3: #0d1117;
-    --border: #1a1f2e;
-    --text: #e2e8f0;
-    --muted: #94a3b8;
-    --dimmed: #475569;
+    --purple: #d90429;
+    --purple-light: #ef233c;
+    --cyan: #8d99ae;
+    --cyan-light: #edf2f4;
+    --bg: #000000;
+    --bg2: #050505;
+    --bg3: #0a0a0a;
+    --border: #1a0a0a;
+    --text: #f8f9fa;
+    --muted: #adb5bd;
+    --dimmed: #6c757d;
   }
 
   html { scroll-behavior: smooth; }
@@ -64,9 +64,7 @@
     width: 100%;
   }
 
-  /* GLOW EFFECTS */
-  .glow-purple { box-shadow: 0 0 20px rgba(139, 92, 246, 0.25); }
-  .glow-cyan { box-shadow: 0 0 20px rgba(34, 211, 238, 0.25); }
+  .glow-red { box-shadow: 0 0 20px rgba(217, 4, 41, 0.25); }
 
   /* ========== NAVBAR ========== */
   .navbar {
@@ -163,7 +161,10 @@
   .hero-glow {
     position: absolute;
     inset: 0;
-    background: radial-gradient(ellipse 70% 60% at 50% 40%, rgba(139, 92, 246, 0.18) 0%, transparent 70%);
+    background: 
+      radial-gradient(ellipse 70% 60% at 50% 40%, rgba(217, 4, 41, 0.15) 0%, transparent 70%),
+      url('hero.png') center/cover no-repeat;
+    opacity: 0.4;
     pointer-events: none;
   }
 
@@ -173,26 +174,46 @@
     display: inline-block;
     margin-bottom: 24px;
     padding: 5px 18px;
-    border: 1px solid rgba(34, 211, 238, 0.35);
-    background: rgba(34, 211, 238, 0.08);
+    border: 1px solid rgba(217, 4, 41, 0.3);
+    background: rgba(217, 4, 41, 0.1);
     border-radius: 9999px;
     font-size: 9px;
     font-weight: 700;
     letter-spacing: 0.35em;
     text-transform: uppercase;
-    color: var(--cyan);
+    color: var(--purple-light);
   }
 
   .hero h1 {
-    font-size: clamp(42px, 7vw, 80px);
-    font-weight: 900;
+    font-size: clamp(38px, 7vw, 72px);
+    font-weight: 600;
     line-height: 1.1;
     color: #fff;
     margin-bottom: 28px;
-    letter-spacing: -0.01em;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    opacity: 0;
+    transform: translateY(30px);
+    animation: revealText 1.2s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
   }
 
-  .hero h1 .highlight { color: var(--purple); }
+  @keyframes revealText {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .hero h1 .highlight { 
+    color: var(--purple); 
+    display: inline-block;
+    animation: glowPulse 3s ease-in-out infinite;
+  }
+
+  @keyframes glowPulse {
+    0%, 100% { text-shadow: 0 0 10px rgba(217, 4, 41, 0); }
+    50% { text-shadow: 0 0 25px rgba(217, 4, 41, 0.8); }
+  }
 
   .hero p {
     font-size: 16px;
@@ -201,6 +222,8 @@
     color: var(--muted);
     max-width: 600px;
     margin: 0 auto 40px;
+    opacity: 0;
+    animation: revealText 1s ease-out forwards 0.4s;
   }
 
   .hero-btns {
@@ -213,22 +236,24 @@
   }
 
   .btn-primary {
-    padding: 18px 40px;
+    padding: 18px 48px;
     background: var(--purple);
     color: #fff;
     font-size: 11px;
-    font-weight: 700;
+    font-weight: 800;
     letter-spacing: 0.3em;
     text-transform: uppercase;
     border: none;
     cursor: pointer;
-    transition: all 0.2s;
-    border-radius: 0;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    border-radius: 100px;
+    box-shadow: 0 4px 20px rgba(217, 4, 41, 0.3);
   }
 
   .btn-primary:hover {
-    background: rgba(139, 92, 246, 0.85);
-    transform: translateY(-1px);
+    background: var(--purple-light);
+    transform: translateY(-2px) scale(1.02);
+    box-shadow: 0 6px 25px rgba(217, 4, 41, 0.5);
   }
 
   .btn-secondary {
@@ -297,7 +322,7 @@
     margin-bottom: 20px;
   }
 
-  .pain-title .accent { color: var(--cyan); }
+  .pain-title .accent { color: var(--purple-light); }
 
   .pain-desc {
     font-size: 15px;
@@ -388,7 +413,7 @@
   .progress-fill {
     height: 100%;
     width: 66%;
-    background: var(--cyan);
+    background: var(--purple);
     border-radius: 2px;
   }
 
@@ -422,7 +447,7 @@
     bottom: 0;
     width: 1px;
     transform: translateX(-50%);
-    background: linear-gradient(to bottom, var(--purple), var(--cyan), transparent);
+    background: linear-gradient(to bottom, var(--purple), #330000, transparent);
   }
 
   .pillar-row {
@@ -454,8 +479,8 @@
   }
 
   .pillar-icon.cyan {
-    border: 2px solid var(--cyan);
-    color: var(--cyan);
+    border: 2px solid var(--purple-light);
+    color: var(--purple-light);
   }
 
   .pillar-icon .material-symbols-outlined { font-size: 26px; }
@@ -518,8 +543,8 @@
   .console-card:hover { transform: translateY(-6px); }
 
   .console-card.featured {
-    border-color: rgba(139, 92, 246, 0.4);
-    box-shadow: 0 0 24px rgba(139, 92, 246, 0.1);
+    border-color: rgba(217, 4, 41, 0.5);
+    box-shadow: 0 0 24px rgba(217, 4, 41, 0.15);
   }
 
   .console-card-img {
@@ -532,7 +557,7 @@
   }
 
   .console-card.featured .console-card-img {
-    border-color: rgba(139, 92, 246, 0.2);
+    border-color: rgba(217, 4, 41, 0.3);
   }
 
   .console-card-img img {
@@ -575,7 +600,7 @@
     text-transform: uppercase;
   }
 
-  .console-features.accent li { color: var(--cyan); }
+  .console-features.accent li { color: var(--purple-light); }
   .console-features.purple li { color: var(--purple); }
 
   /* ========== PRICING ========== */
@@ -599,15 +624,15 @@
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    border: 1px solid rgba(139, 92, 246, 0.25);
-    box-shadow: 0 0 16px rgba(139, 92, 246, 0.08);
+    border: 1px solid rgba(217, 4, 41, 0.3);
+    box-shadow: 0 0 16px rgba(217, 4, 41, 0.1);
     position: relative;
     min-height: 340px;
   }
 
   .pricing-card.featured {
-    border: 2px solid rgba(34, 211, 238, 0.4);
-    box-shadow: 0 0 24px rgba(34, 211, 238, 0.1);
+    border: 2px solid rgba(217, 4, 41, 0.6);
+    box-shadow: 0 0 24px rgba(217, 4, 41, 0.2);
     transform: scale(1.04);
     z-index: 2;
   }
@@ -617,8 +642,8 @@
     top: -14px;
     left: 50%;
     transform: translateX(-50%);
-    background: var(--cyan);
-    color: var(--bg);
+    background: var(--purple);
+    color: #fff;
     font-size: 9px;
     font-weight: 800;
     letter-spacing: 0.2em;
@@ -699,9 +724,9 @@
   .btn-plan-filled {
     width: 100%;
     padding: 16px;
-    background: var(--cyan);
+    background: var(--purple);
     border: none;
-    color: var(--bg);
+    color: #fff;
     font-size: 10px;
     font-weight: 700;
     letter-spacing: 0.2em;
@@ -710,7 +735,7 @@
     transition: all 0.2s;
   }
 
-  .btn-plan-filled:hover { background: var(--cyan-light); }
+  .btn-plan-filled:hover { background: var(--purple-light); }
 
   /* ========== WHO ARE YOU ========== */
   .section-who {
@@ -746,7 +771,7 @@
   }
 
   .who-card:hover { border-color: rgba(139, 92, 246, 0.4); }
-  .who-card:nth-child(2):hover { border-color: rgba(34, 211, 238, 0.4); }
+  .who-card:nth-child(2):hover { border-color: rgba(217, 4, 41, 0.5); }
 
   .who-type {
     font-size: 9px;
@@ -757,7 +782,7 @@
   }
 
   .who-type.purple { color: var(--purple); }
-  .who-type.cyan { color: var(--cyan); }
+  .who-type.cyan { color: var(--purple-light); }
 
   .who-card h3 {
     font-family: 'Inter', sans-serif;
@@ -878,7 +903,7 @@
     letter-spacing: -0.01em;
   }
 
-  .cta-content h2 .accent { color: var(--cyan); }
+  .cta-content h2 .accent { color: var(--purple-light); }
 
   .cta-content p {
     font-size: 15px;
@@ -898,12 +923,12 @@
     border: none;
     cursor: pointer;
     transition: all 0.3s;
-    box-shadow: 0 0 40px rgba(139, 92, 246, 0.5);
+    box-shadow: 0 0 40px rgba(217, 4, 41, 0.5);
   }
 
   .btn-cta:hover {
     transform: scale(1.04);
-    box-shadow: 0 0 60px rgba(139, 92, 246, 0.7);
+    box-shadow: 0 0 60px rgba(217, 4, 41, 0.7);
   }
 
   /* ========== FOOTER ========== */
@@ -1018,14 +1043,17 @@
 <!-- NAVBAR -->
 <header class="navbar">
   <div class="nav-brand">
-    <span class="material-symbols-outlined logo-icon">change_history</span>
-    <span class="brand-name">Mind Weapon</span>
+    <span class="material-symbols-outlined logo-icon">psychology</span>
+    <div>
+      <div class="brand-name">Secret Society</div>
+      <div style="font-size: 8px; letter-spacing: 0.1em; color: var(--muted); text-transform: uppercase; font-weight: 600;">Knowledge for the Few</div>
+    </div>
   </div>
   <nav class="nav-links">
-    <a href="#systems">Systems</a>
-    <a href="#pricing">Pricing</a>
-    <a href="#console">Console</a>
-    <button class="btn-nav">Enter Protocol</button>
+    <a href="#systems">Philosophy</a>
+    <a href="#console">Psychology</a>
+    <a href="#pricing">Initiation</a>
+    <button class="btn-nav">Enter Now</button>
   </nav>
   <button class="mobile-menu-btn">
     <span class="material-symbols-outlined">menu</span>
@@ -1034,19 +1062,19 @@
 
 <!-- HERO -->
 <section class="hero">
-  <div class="hero-glow"></div>
+  <div class="hero-glow" style="background: radial-gradient(ellipse 70% 60% at 50% 40%, rgba(217, 4, 41, 0.2) 0%, transparent 70%);"></div>
   <div class="hero-content">
-    <div class="hero-badge">Initiation Active</div>
-    <h1>Build A Mind No One Can <span class="highlight">Compete</span> With</h1>
-    <p>Rebuild your inner OS. Transform scattered thoughts into a precision instrument of execution. The protocol for those who refuse to be average.</p>
+    <div class="hero-badge">Exclusive Initiation</div>
+    <h1>Built for the <span class="highlight">few</span>, not for the crowd.</h1>
+    <p>Secret Society is a dark premium brand built to launch one exclusive service around psychology awareness, philosophy, and polymath development with a bold, intense identity.</p>
     <div class="hero-btns">
-      <button class="btn-primary">Enter The Protocol</button>
-      <button class="btn-secondary">View Systems</button>
+      <button class="btn-primary" id="main-cta">Enter Now</button>
+      <button class="btn-secondary">The Philosophy</button>
     </div>
     <div class="hero-tags">
-      <span><span class="material-symbols-outlined">verified</span> Cognitive Superiority</span>
-      <span><span class="material-symbols-outlined">verified</span> Dark Polymathy</span>
-      <span><span class="material-symbols-outlined">verified</span> Inner OS Architecture</span>
+      <span><span class="material-symbols-outlined">psychology</span> Psychology Awareness</span>
+      <span><span class="material-symbols-outlined">history_edu</span> Ancient Philosophy</span>
+      <span><span class="material-symbols-outlined">diversity_3</span> Polymath Development</span>
     </div>
   </div>
 </section>
@@ -1057,30 +1085,30 @@
 <section class="section-pain">
   <div class="pain-grid">
     <div>
-      <h2 class="pain-title">You're Not Broken, You Need An <span class="accent">Inner OS</span></h2>
-      <p class="pain-desc">Traditional productivity is a facade. You don't need more 'hacks'; you need a fundamental restructuring of your mental architecture. Most minds are operating on outdated, fragmented software.</p>
+      <h2 class="pain-title">The Psychology of <span class="accent">Elite Focus</span></h2>
+      <p class="pain-desc">Modern existence is designed to fragment your consciousness. You are currently operating on an archaic mental framework, vulnerable to dopamine exploitations and cognitive noise.</p>
       <div class="pain-items">
         <div class="pain-item">
-          <span class="material-symbols-outlined" style="color:var(--purple)">warning</span>
+          <span class="material-symbols-outlined" style="color:var(--purple)">psychology</span>
           <div>
             <h4>The Truth</h4>
-            <p>Your current mental state is a victim of modern noise and dopamine-driven fragmentation. You are being outpaced by those who control their focus.</p>
+            <p>Your biological software hasn't updated in 50,000 years. We provide the modern patches for the 21st-century polymath.</p>
           </div>
         </div>
         <div class="pain-item">
-          <span class="material-symbols-outlined" style="color:var(--cyan)">shield</span>
+          <span class="material-symbols-outlined" style="color:var(--purple-light)">history_edu</span>
           <div>
             <h4>The Solution</h4>
-            <p>The Protocol provides the tactical framework to weaponize your intelligence through modular mental systems.</p>
+            <p>Secret Society bridges ancient stoic philosophy with cutting-edge psychological awareness to forge an unbreakable mind.</p>
           </div>
         </div>
       </div>
     </div>
     <div class="pain-image-wrap">
       <div class="pain-image-overlay"></div>
-      <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuD85WKDIAyVPyB4GdvdK1Qt_GcyxrtsT4y0JXVweLGjyfi99f0XZCvVyHkmb5o6nFbCKsAWv1iE9NcyFyEM_nVug6qRQWwdEbVWXnRnae604LS2tDOkTf40YuogolVZstv8nZRWZHQ6FQa4OP1V-bq463uTxeqX311FQYAOc2crBm5eH9a26EOUG8pmJm87WgtVqIQC6gGMdr17EYkExl6780t7chkJQUX7T6qdl2QruAcgMKsgYu-39vYQLCOyxwBaOj7PWNqr0Jan" alt="Neural network brain visualization"/>
+      <img src="psychology.png" alt="Neural network brain visualization"/>
       <div class="pain-image-badge">
-        <p>System_Diagnostic: Running...</p>
+        <p>Psychology_Diagnostic: Analyzing...</p>
         <div class="progress-bar"><div class="progress-fill"></div></div>
       </div>
     </div>
@@ -1089,17 +1117,17 @@
 
 <!-- FIVE PILLARS -->
 <section class="section-pillars" id="systems">
-  <h2 class="section-title">The Five Pillars</h2>
+  <h2 class="section-title">The Three Pillars</h2>
   <div class="pillars-timeline">
 
     <!-- Pillar 1 - left content -->
     <div class="pillar-row">
       <div class="pillar-icon purple">
-        <span class="material-symbols-outlined">swords</span>
+        <span class="material-symbols-outlined">psychology</span>
       </div>
       <div class="pillar-content" style="text-align:right; order:-1;">
-        <h3>Tactical Execution</h3>
-        <p>Converting abstract strategy into decisive daily action without hesitation.</p>
+        <h3>Psychology Awareness</h3>
+        <p>Understanding the hidden biases and biological triggers that control your behavior.</p>
       </div>
       <div class="pillar-spacer"></div>
     </div>
@@ -1108,46 +1136,22 @@
     <div class="pillar-row">
       <div class="pillar-spacer"></div>
       <div class="pillar-icon cyan">
-        <span class="material-symbols-outlined">psychology</span>
+        <span class="material-symbols-outlined">history_edu</span>
       </div>
       <div class="pillar-content" style="text-align:left;">
-        <h3>Cognitive Mapping</h3>
-        <p>Visualizing complex systems and information hierarchies in real-time.</p>
+        <h3>Ancient Philosophy</h3>
+        <p>Implementing timeless frameworks like Stoicism and Hellenism for modern emotional resilience.</p>
       </div>
     </div>
 
     <!-- Pillar 3 - left content -->
     <div class="pillar-row">
       <div class="pillar-icon purple">
-        <span class="material-symbols-outlined">hub</span>
+        <span class="material-symbols-outlined">diversity_3</span>
       </div>
       <div class="pillar-content" style="text-align:right; order:-1;">
-        <h3>Node Expansion</h3>
-        <p>The polymathic process of linking disparate domains into a unified web of knowledge.</p>
-      </div>
-      <div class="pillar-spacer"></div>
-    </div>
-
-    <!-- Pillar 4 - right content -->
-    <div class="pillar-row">
-      <div class="pillar-spacer"></div>
-      <div class="pillar-icon cyan">
-        <span class="material-symbols-outlined">security</span>
-      </div>
-      <div class="pillar-content" style="text-align:left;">
-        <h3>Mental Fortification</h3>
-        <p>Establishing unshakeable boundaries against external distraction and manipulation.</p>
-      </div>
-    </div>
-
-    <!-- Pillar 5 - left content -->
-    <div class="pillar-row">
-      <div class="pillar-icon purple">
-        <span class="material-symbols-outlined">model_training</span>
-      </div>
-      <div class="pillar-content" style="text-align:right; order:-1;">
-        <h3>Neural Optimization</h3>
-        <p>Fine-tuning your cognitive patterns for peak performance and clarity of thought.</p>
+        <h3>Polymath Development</h3>
+        <p>Synthesizing science, art, and history into a unique lens of hyper-effective perception.</p>
       </div>
       <div class="pillar-spacer"></div>
     </div>
@@ -1158,44 +1162,44 @@
 <!-- COMMAND CONSOLE -->
 <section class="section-console" id="console">
   <div style="max-width:1200px;margin:0 auto;text-align:center;margin-bottom:64px;">
-    <h2 class="section-title" style="margin-bottom:12px;">The Command Console</h2>
-    <p class="text-muted" style="font-size:14px;">Three modular interfaces to control your cognitive output.</p>
+    <h2 class="section-title" style="margin-bottom:12px;">Psychological Interfaces</h2>
+    <p class="text-muted" style="font-size:14px;">Tools designed to leverage your cognitive architecture.</p>
   </div>
   <div class="console-grid">
     <!-- Card 1 -->
     <div class="console-card">
       <div class="console-card-img">
-        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOp1cNOVZFPVzyblMmGmGaSi3w78UAaMnepXaYuS0F5MH8MQKoXJACNtlFVfB6b0CCM9WYQwNGEB2a8MMNFZ2n2ya5wippl0UNmLst6XoNTboaj8sRjTJ0EZ6cTGks7uufO5l66qojxnGZG4ODveD6WcPyg53NCysfUG7lGdMl_2s82F2kETK3_eCWzTG3OaAxZfEnP2NGesIbXy-LhDzhqsL1uCcsFdXBOFZiuVMGHiSx8BkUN8HRAR3RgzwOU8bI7VLzbNzLZnQ6" alt="War Day Planner UI"/>
+        <img src="polymath.png" alt="Philosophy Ledger UI"/>
       </div>
-      <h4>War Day Planner</h4>
-      <p>A high-stakes daily architect focusing on leverage points, not list-checking.</p>
+      <h4>Philosophy Ledger</h4>
+      <p>A daily workspace to apply ancient wisdom to current high-stakes decisions.</p>
       <ul class="console-features accent">
-        <li>+ Leverage Scoring</li>
-        <li>+ Entropy Tracking</li>
+        <li>+ Wisdom Mapping</li>
+        <li>+ Bio-Logic Sync</li>
       </ul>
     </div>
     <!-- Card 2 Featured -->
     <div class="console-card featured">
       <div class="console-card-img">
-        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvHwexyhCmaZcMNavMQT2Qw8rHv3BZthEpnXI6B2VHzpAxEvtL5TtNSE4h289wpbLsGugKTlFpXC2Uyv7qnlaS0GPbKdkYydhyS-gGakHR22V_Ial6zb9jLgusjY8xx4Cc2Ilz1MMXgTBjcwqYyOsJpgleZ3b_3urgiVjwbHNDCck9aewQ3W6xc6YtsroiGLfl68f4fzVu2nU-NUNuzBA5Ta3sHglJy8lnyNDqfG0t_bs_1MQrmQHGAFgxVYe4x3uGYGEFiNsVzVqj" alt="Polymath Focus Board UI"/>
+        <img src="polymath.png" alt="Polymath Connection Board UI"/>
       </div>
-      <h4>Polymath Focus Board</h4>
-      <p>Cross-disciplinary knowledge map to identify unique insights across fields.</p>
+      <h4>Polymath Connection Board</h4>
+      <p>Identifying hidden patterns across psychology, history, and physics.</p>
       <ul class="console-features purple">
-        <li>+ Node Correlation</li>
-        <li>+ Deep-Link Engine</li>
+        <li>+ Pattern Recognition</li>
+        <li>+ Deep-Insight Engine</li>
       </ul>
     </div>
     <!-- Card 3 -->
     <div class="console-card">
       <div class="console-card-img">
-        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBp-XpjA81x6OhftwhfIqwYwEfcvBvNSbtz959fnD16rulkP0OAHbzhw22SKEmVG_WHKi5dgvxUUKL8Z6duTnDCckxtddhUBS8R8f7u3HAmdlN5zBJTYSOcN6NQHdHqwD3jpFdvzVCNh0K44YeZCDOguJiX5JscUXn75fVQAPb03Ft_dOQVVGxlZNpyS7kPp8w5oTE11LbsXEdzzAf40qcXQvR3zzCPJIQCpnepv_PVPgFLPdTO0jm_tvYSR611VpTOngaXGLwlDXEm" alt="Mind Boundary Console UI"/>
+        <img src="polymath.png" alt="Cognitive Boundary Console UI"/>
       </div>
-      <h4>Mind & Boundary Console</h4>
-      <p>Real-time focus monitoring and boundary enforcement protocols.</p>
+      <h4>Cognitive Boundary Console</h4>
+      <p>Hardening your focus against 21st-century psychological warfare.</p>
       <ul class="console-features accent">
-        <li>+ Bio-Response Log</li>
         <li>+ Isolation Mode</li>
+        <li>+ Dopamine Lock</li>
       </ul>
     </div>
   </div>
@@ -1310,12 +1314,12 @@
 <!-- FINAL CTA -->
 <section class="section-cta">
   <div class="cta-bg-img">
-    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjwOFqtXmXcw9WZc7lSV7gsm30mQa8E6IVsat0m-bVSfi1ctQmQntoRCCPihKWtF96sBEXMl8Mgga7CGi-LJOHcnuZTe5ObvInXCEAxLVMIa8hqF1yeOphJAHUXdKjlRLttctcgtLbjSMuQ68RtHCuRdSR-eAKvr8c2rLuPlPfLZAk2IWi-sZ7Eg2RrhtanTCqyhop2wTxklHZdhSMshO8kvWWb5APis_TZZfTROj-vNBZ1_7eBLLbaDc7hAzofSKklHeiEtc6qr8j" alt="Brain scan"/>
+    <img src="hero.png" alt="Secret Society Final Visual"/>
   </div>
   <div class="cta-content">
-    <h2>Your Mind Is Already<br/>Dangerous.<br/><span class="accent">Make It Unbeatable.</span></h2>
-    <p>The Protocol is waiting. The initiation sequence is active.</p>
-    <button class="btn-cta">Initialize Protocol</button>
+    <h2>Built for the <span class="highlight">few</span>.<br/><span class="accent">Initiate your transformation.</span></h2>
+    <p>Psychology awareness, philosophy mastery, and polymathic growth await inside.</p>
+    <button class="btn-cta">Enter The Society</button>
   </div>
 </section>
 
@@ -1323,15 +1327,15 @@
 <footer class="footer">
   <div class="footer-inner">
     <div class="footer-brand">
-      <span class="material-symbols-outlined">change_history</span>
-      <span>Mind Weapon Protocol</span>
+      <span class="material-symbols-outlined">psychology</span>
+      <span>Secret Society</span>
     </div>
     <div class="footer-links">
       <a href="#">Term of Use</a>
       <a href="#">Encryption Policy</a>
       <a href="#">Contact Command</a>
     </div>
-    <p class="footer-copy">© 2024 MWP Systems. All Rights Reserved.</p>
+    <p class="footer-copy">© 2024 Secret Society. All Rights Reserved.</p>
   </div>
 </footer>
 
